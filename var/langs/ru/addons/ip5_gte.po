@@ -1,0 +1,349 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: tygh\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Russian\n"
+"Language: ru_RU\n"
+
+msgctxt "Addons::name::ip5_gte"
+msgid "IP5 Agency - Together effective"
+msgstr "IP5 Agency — Вместе эффективней"
+
+msgctxt "Addons::description::ip5_gte"
+msgid "Steps and product bindings for Together Effective"
+msgstr "Создание шагов и привязка товаров для блока «Вместе эффективнее»"
+
+msgctxt "Languages::ip5_gte.menu"
+msgid "Together effective"
+msgstr "Вместе эффективней"
+
+msgctxt "Languages::ip5_gte"
+msgid "ip5_gte"
+msgstr "Вместе эффективнее"
+
+msgctxt "Languages::block_ip5_gte"
+msgid "block_ip5_gte"
+msgstr "IP5: Вместе эффективнее"
+
+msgctxt "Languages::ip5_gte.no_items"
+msgid "ip5_gte.no_items"
+msgstr "Нет элементов для отображения"
+
+msgctxt "Languages::ip5_gte.steps"
+msgid "Steps"
+msgstr "Шаги"
+
+msgctxt "Languages::ip5_gte.step"
+msgid "Steps"
+msgstr "Шаг"
+
+msgctxt "Languages::ip5_gte.step_name"
+msgid "Step name"
+msgstr "Название шага"
+
+msgctxt "Languages::ip5_gte.position"
+msgid "Position"
+msgstr "Позиция"
+
+msgctxt "Languages::ip5_gte.add_step"
+msgid "Add step"
+msgstr "Добавить шаг"
+
+msgctxt "Languages::ip5_gte.edit_step"
+msgid "Edit step"
+msgstr "Редактировать шаг"
+
+msgctxt "Languages::ip5_gte.delete_step"
+msgid "Delete step"
+msgstr "Удалить шаг"
+
+msgctxt "Languages::ip5_gte.tab_title"
+msgid "Together effective"
+msgstr "Вместе эффективней"
+
+msgctxt "Languages::ip5_gte.priority"
+msgid "Priority"
+msgstr "Приоритет"
+
+msgctxt "Languages::ip5_gte.no_steps"
+msgid "No steps yet"
+msgstr "Шаги ещё не созданы"
+
+msgctxt "Languages::ip5_gte.source"
+msgid "Source"
+msgstr "Источник"
+
+msgctxt "Languages::ip5_gte.only_this_product"
+msgid "Only this product"
+msgstr "Только для этого товара"
+
+msgctxt "Languages::used"
+msgid "Used"
+msgstr "Уже используется"
+
+msgctxt "Languages::ip5_gte.owner"
+msgid "Owner"
+msgstr "Источник"
+
+msgctxt "Languages::ip5_gte.global_step"
+msgid "Global step"
+msgstr "Глобальный шаг"
+
+msgctxt "Languages::ip5_gte.already_added"
+msgid "Already added"
+msgstr "Уже добавлен"
+
+msgctxt "Languages::ip5_gte.select_from_list"
+msgid "IP5 GTE: select_from_list"
+msgstr "Выбрать из списка"
+
+msgctxt "Languages::edit_step"
+msgid "Edit step"
+msgstr "Редактирование шага"
+
+msgctxt "Languages::product_priority_updated"
+msgid "Product priority updated"
+msgstr "Приоритет товара изменён"
+
+
+msgctxt "Languages::ip5_gte.follow_one_step"
+msgid "IP5 GTE: follow_one_step"
+msgstr "Мы собрали комплекс средств, которые станут более эффективными вместе. Для качественного ухода следуйте основному шагу"
+
+msgctxt "Languages::ip5_gte.follow_n_steps"
+msgid "IP5 GTE: follow_n_steps"
+msgstr "Мы собрали комплекс средств, которые станут более эффективными вместе. Для качественного ухода следуйте основным [n] шагам"
+=======
+msgid ""
+msgstr ""
+"Project-Id-Version: tygh\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Russian\n"
+"Language: ru_RU\n"
+
+msgctxt "Addons::name::ip5_gte"
+msgid "IP5 Agency - Together effective"
+msgstr "IP5 Agency — Вместе эффективней"
+
+msgctxt "Addons::description::ip5_gte"
+msgid "Steps and product bindings for Together Effective"
+msgstr "Создание шагов и привязка товаров для блока «Вместе эффективнее»"
+
+msgctxt "Languages::ip5_gte.menu"
+msgid "Together effective"
+msgstr "Вместе эффективней"
+
+msgctxt "Languages::ip5_gte"
+msgid "ip5_gte"
+msgstr "Вместе эффективнее"
+
+msgctxt "Languages::block_ip5_gte"
+msgid "block_ip5_gte"
+msgstr "IP5: Вместе эффективнее"
+
+msgctxt "Languages::ip5_gte.no_items"
+msgid "ip5_gte.no_items"
+msgstr "Нет элементов для отображения"
+
+msgctxt "Languages::ip5_gte.steps"
+msgid "Steps"
+msgstr "Шаги"
+
+msgctxt "Languages::ip5_gte.step"
+msgid "Steps"
+msgstr "Шаг"
+
+msgctxt "Languages::ip5_gte.step_name"
+msgid "Step name"
+msgstr "Название шага"
+
+msgctxt "Languages::ip5_gte.position"
+msgid "Position"
+msgstr "Позиция"
+
+msgctxt "Languages::ip5_gte.add_step"
+msgid "Add step"
+msgstr "Добавить шаг"
+
+msgctxt "Languages::ip5_gte.edit_step"
+msgid "Edit step"
+msgstr "Редактировать шаг"
+
+msgctxt "Languages::ip5_gte.delete_step"
+msgid "Delete step"
+msgstr "Удалить шаг"
+
+msgctxt "Languages::ip5_gte.tab_title"
+msgid "Together effective"
+msgstr "Вместе эффективней"
+
+msgctxt "Languages::ip5_gte.priority"
+msgid "Priority"
+msgstr "Приоритет"
+
+msgctxt "Languages::ip5_gte.no_steps"
+msgid "No steps yet"
+msgstr "Шаги ещё не созданы"
+
+msgctxt "Languages::ip5_gte.source"
+msgid "Source"
+msgstr "Источник"
+
+msgctxt "Languages::ip5_gte.only_this_product"
+msgid "Only this product"
+msgstr "Только для этого товара"
+
+msgctxt "Languages::used"
+msgid "Used"
+msgstr "Уже используется"
+
+msgctxt "Languages::ip5_gte.owner"
+msgid "Owner"
+msgstr "Источник"
+
+msgctxt "Languages::ip5_gte.global_step"
+msgid "Global step"
+msgstr "Глобальный шаг"
+
+msgctxt "Languages::ip5_gte.already_added"
+msgid "Already added"
+msgstr "Уже добавлен"
+
+msgctxt "Languages::ip5_gte.select_from_list"
+msgid "IP5 GTE: select_from_list"
+msgstr "Выбрать из списка"
+
+msgctxt "Languages::edit_step"
+msgid "Edit step"
+msgstr "Редактирование шага"
+
+msgctxt "Languages::product_priority_updated"
+msgid "Product priority updated"
+msgstr "Приоритет товара изменён"
+
+
+msgctxt "Languages::ip5_gte.follow_one_step"
+msgid "IP5 GTE: follow_one_step"
+msgstr "Мы собрали комплекс средств, которые станут более эффективными вместе. Для качественного ухода следуйте основному шагу"
+
+msgctxt "Languages::ip5_gte.follow_n_steps"
+msgid "IP5 GTE: follow_n_steps"
+msgstr "Мы собрали комплекс средств, которые станут более эффективными вместе. Для качественного ухода следуйте основным [n] шагам"
+>>>>>>> 6c98932 (update ip5_extra_addons)
+=======
+msgid ""
+msgstr ""
+"Project-Id-Version: tygh\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Russian\n"
+"Language: ru_RU\n"
+
+msgctxt "Addons::name::ip5_gte"
+msgid "IP5 Agency - Together effective"
+msgstr "IP5 Agency — Вместе эффективней"
+
+msgctxt "Addons::description::ip5_gte"
+msgid "Steps and product bindings for Together Effective"
+msgstr "Создание шагов и привязка товаров для блока «Вместе эффективнее»"
+
+msgctxt "Languages::ip5_gte.menu"
+msgid "Together effective"
+msgstr "Вместе эффективней"
+
+msgctxt "Languages::ip5_gte"
+msgid "ip5_gte"
+msgstr "Вместе эффективнее"
+
+msgctxt "Languages::block_ip5_gte"
+msgid "block_ip5_gte"
+msgstr "IP5: Вместе эффективнее"
+
+msgctxt "Languages::ip5_gte.no_items"
+msgid "ip5_gte.no_items"
+msgstr "Нет элементов для отображения"
+
+msgctxt "Languages::ip5_gte.steps"
+msgid "Steps"
+msgstr "Шаги"
+
+msgctxt "Languages::ip5_gte.step"
+msgid "Steps"
+msgstr "Шаг"
+
+msgctxt "Languages::ip5_gte.step_name"
+msgid "Step name"
+msgstr "Название шага"
+
+msgctxt "Languages::ip5_gte.position"
+msgid "Position"
+msgstr "Позиция"
+
+msgctxt "Languages::ip5_gte.add_step"
+msgid "Add step"
+msgstr "Добавить шаг"
+
+msgctxt "Languages::ip5_gte.edit_step"
+msgid "Edit step"
+msgstr "Редактировать шаг"
+
+msgctxt "Languages::ip5_gte.delete_step"
+msgid "Delete step"
+msgstr "Удалить шаг"
+
+msgctxt "Languages::ip5_gte.tab_title"
+msgid "Together effective"
+msgstr "Вместе эффективней"
+
+msgctxt "Languages::ip5_gte.priority"
+msgid "Priority"
+msgstr "Приоритет"
+
+msgctxt "Languages::ip5_gte.no_steps"
+msgid "No steps yet"
+msgstr "Шаги ещё не созданы"
+
+msgctxt "Languages::ip5_gte.source"
+msgid "Source"
+msgstr "Источник"
+
+msgctxt "Languages::ip5_gte.only_this_product"
+msgid "Only this product"
+msgstr "Только для этого товара"
+
+msgctxt "Languages::used"
+msgid "Used"
+msgstr "Уже используется"
+
+msgctxt "Languages::ip5_gte.owner"
+msgid "Owner"
+msgstr "Источник"
+
+msgctxt "Languages::ip5_gte.global_step"
+msgid "Global step"
+msgstr "Глобальный шаг"
+
+msgctxt "Languages::ip5_gte.already_added"
+msgid "Already added"
+msgstr "Уже добавлен"
+
+msgctxt "Languages::ip5_gte.select_from_list"
+msgid "IP5 GTE: select_from_list"
+msgstr "Выбрать из списка"
+
+msgctxt "Languages::edit_step"
+msgid "Edit step"
+msgstr "Редактирование шага"
+
+msgctxt "Languages::product_priority_updated"
+msgid "Product priority updated"
+msgstr "Приоритет товара изменён"
+
+
+msgctxt "Languages::ip5_gte.follow_one_step"
+msgid "IP5 GTE: follow_one_step"
+msgstr "Мы собрали комплекс средств, которые станут более эффективными вместе. Для качественного ухода следуйте основному шагу"
+
+msgctxt "Languages::ip5_gte.follow_n_steps"
+msgid "IP5 GTE: follow_n_steps"
+msgstr "Мы собрали комплекс средств, которые станут более эффективными вместе. Для качественного ухода следуйте основным [n] шагам"
+>>>>>>> 369cb7b (update ip5_extra_addons)

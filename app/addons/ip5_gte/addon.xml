@@ -1,0 +1,64 @@
+<?xml version="1.0"?>
+<addon scheme="3.0">
+    <id>ip5_gte</id>
+    <version>1.2</version>
+    <priority>1000</priority>
+    <auto_install>ULTIMATE,MULTIVENDOR</auto_install>
+    <default_language>ru</default_language>
+    <status>active</status>
+    <supplier>IP5 Agency</supplier>
+    <supplier_link>https://ip5.agency</supplier_link>
+    <authors>
+        <author>
+            <name>IP5 Agency</name>
+            <email>mail@ip5.agency</email>
+            <url>https://ip5.agency</url>
+            <phone>+7(978) 285-55-58</phone>
+        </author>
+    </authors>
+
+    <queries>
+        <item for="install">
+            CREATE TABLE IF NOT EXISTS `?:ip5_gte_steps` (
+            `step_id` MEDIUMINT(8) UNSIGNED NOT NULL AUTO_INCREMENT,
+            `step_name` VARCHAR(255) NOT NULL,
+            `position` SMALLINT(5) UNSIGNED NOT NULL DEFAULT 0,
+            `status` CHAR(1) NOT NULL DEFAULT 'A',
+            `owner_product_id` MEDIUMINT(8) UNSIGNED NOT NULL DEFAULT 0,
+            PRIMARY KEY (`step_id`),
+            KEY `owner_product_id` (`owner_product_id`)
+            ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+        </item>
+
+        <item for="install">
+            CREATE TABLE IF NOT EXISTS `?:ip5_gte` (
+            `step_id` MEDIUMINT(8) UNSIGNED NOT NULL,
+            `product_id` MEDIUMINT(8) UNSIGNED NOT NULL,
+            `priority` SMALLINT(5) UNSIGNED NOT NULL DEFAULT 0,
+            PRIMARY KEY (`step_id`, `product_id`),
+            KEY `priority` (`priority`),
+            KEY `product_id` (`product_id`)
+            ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+        </item>
+
+        <item for="install">
+            CREATE TABLE IF NOT EXISTS `?:ip5_gte_items` (
+            `step_id`    MEDIUMINT(8)  UNSIGNED NOT NULL,
+            `product_id` MEDIUMINT(8)  UNSIGNED NOT NULL,
+            `amount`     SMALLINT(5)   UNSIGNED NOT NULL DEFAULT 1,
+            `priority`   SMALLINT(5)   UNSIGNED NOT NULL DEFAULT 0,
+            PRIMARY KEY (`step_id`, `product_id`),
+            KEY `step_id` (`step_id`),
+            KEY `priority` (`priority`)
+            ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+        </item>
+
+        <item for="uninstall">DROP TABLE IF EXISTS `?:ip5_gte_items`;</item>
+        <item for="uninstall">DROP TABLE IF EXISTS `?:ip5_gte`;</item>
+        <item for="uninstall">DROP TABLE IF EXISTS `?:ip5_gte_steps`;</item>
+    </queries>
+
+    <functions>
+        <item for="install">fn_ip5_gte_install</item>
+    </functions>
+</addon>

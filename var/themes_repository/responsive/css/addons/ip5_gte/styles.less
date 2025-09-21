@@ -1,0 +1,130 @@
+/************************************************************************************
+* This is commercial software, only users who have purchased a valid license and    *
+* accept to the terms of the license agreement can install and use this program.    *
+* @ 2025                                                                            *
+* --------------------------------------------------------------------------------- *
+* website: https://ip5.agency                                                       *
+*   email: mail@ip5.agency                                                          *
+************************************************************************************/
+
+.ip5-gte {
+    position: relative;
+
+    &__lead {
+        position: relative;
+        width: 50%;
+        top: -20px;
+        font-weight: 400;
+        font-size: 22px;
+        line-height: 30px;
+        color: #5E5E5E;
+
+        @media only screen and (max-width: 767px) {
+            width: auto;
+            top: -5px;
+            margin: 0 8px 15px 8px;
+            padding: 0 8px;
+            font-size: 16px;
+            line-height: 20px;
+        }
+    }
+
+    &__title {
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: space-between;
+        align-items: center;
+        margin: 0 8px 8px 8px;
+        padding: 14px 16px;
+        background: @base;
+        border-radius: 16px;
+
+        em {
+            font-family: @title_font;
+            font-weight: 400;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 30px;
+            text-transform: uppercase;
+            color: @footer_text;
+            padding: 0;
+        }
+
+        span {
+            font-size: 18px;
+            line-height: 20px;
+            text-transform: lowercase;
+            color: @gradient-end;
+        }
+
+        @media only screen and (max-width : 767px) {
+            justify-content: flex-start;
+            flex-flow: column wrap;
+            align-items: flex-start;
+            padding: 10px 12px;
+            margin: 0 4px 4px 4px;
+
+            em {
+                font-size: 22px;
+                line-height: 28px;
+            }
+
+            span {
+                font-size: 16px;
+                line-height: 18px;
+            }
+
+        }
+    }
+
+    .show-me-more-grid {
+
+        .grid-list {
+            display: flex;
+            flex-flow: row wrap;
+            flex-wrap: nowrap;
+            overflow-x: scroll;
+            padding-bottom: 16px;
+            margin: 0;
+
+            @media only screen and (max-width : 767px) {
+                margin: 0;
+                padding-left: 4px;
+                padding-right: 4px;
+            }
+
+            &::-webkit-scrollbar {
+                width: 4px;
+                height: 4px;
+            }
+            &::-webkit-scrollbar-track {
+                background: @base;
+                margin-left: 8px;
+                margin-right: 8px;
+                border-radius: 4px;
+            }
+            &::-webkit-scrollbar-thumb {
+                background: @primary_button;
+                border-radius: 4px;
+                cursor: grab;
+            }
+
+            [class*="ty-column"] {
+                min-width: 340px !important;
+                width: calc(~'100vw - 340px') !important;
+                margin-left: -8px;
+
+                @media only screen and (max-width : 767px) {
+                    display: inline-block;
+                    margin-left: 0;
+                    min-width: calc(~'100vw - 126px')!important;
+                    width: calc(~'100vw - 126px') !important;
+                }
+
+            }
+       
+        }
+
+    }
+
+}
